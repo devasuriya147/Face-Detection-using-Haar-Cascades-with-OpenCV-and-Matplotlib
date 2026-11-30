@@ -143,9 +143,13 @@ else:
 ```
 ## Output
 <img width="232" height="260" alt="image" src="https://github.com/user-attachments/assets/fcf4ae1a-cadc-4e9d-8808-92ef35e94972" />
+
 <img width="210" height="247" alt="image" src="https://github.com/user-attachments/assets/f2c92bef-db39-4d52-8a03-1e7f98ee16f0" />
+
 <img width="197" height="252" alt="image" src="https://github.com/user-attachments/assets/0a9f3271-1628-4022-9f23-7cd8be838395" />
+
 <img width="205" height="248" alt="image" src="https://github.com/user-attachments/assets/fd8ca8f7-5ba1-43dd-952c-82ad43c7f2c0" />
+
 <img width="208" height="255" alt="image" src="https://github.com/user-attachments/assets/8f51f0d3-0669-4f9d-add9-d638ad5e1ad9" />
 
 
